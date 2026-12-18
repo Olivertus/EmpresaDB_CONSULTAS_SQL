@@ -13,7 +13,7 @@ Solución del taller de consultas SQL de **MySQL I** sobre la base de datos **Em
 | Archivo | Descripción |
 |---|---|
 | `Taller_Consultas_SQL_EmpresaDB.sql` | Las 19 consultas numeradas y comentadas, en el orden del enunciado. |
-| `Documentacion_Taller_Consultas_SQL.docx` | Documento de evidencias: enunciado, sentencia, descripción y captura de resultado de cada consulta. |
+| `Documentacion_Taller_Consultas_SQL.pdf` | Documento de evidencias: enunciado, sentencia, descripción y captura de resultado de cada consulta. |
 | `Taller_Departamentos_Empleados_MySQL.sql` | Script que crea EmpresaDB, sus tablas y los datos de prueba. Debe ejecutarse antes que las consultas. |
 | `README.md` | Este documento. |
 
@@ -117,4 +117,3 @@ Cada consulta va precedida de un comentario con su número, para ubicarla fácil
 
 **Oliver Estivemsom Moreno Patiño**
 Campuslands · Software · Grupo A4
-Docente: Duvan Yahir Sanabria
