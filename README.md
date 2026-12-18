@@ -1,4 +1,4 @@
-# Taller Práctico: Consultas SQL sobre EmpresaDB
+# Consultas SQL sobre EmpresaDB
 
 ![MySQL](https://img.shields.io/badge/MySQL-8.x-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![MySQL Workbench](https://img.shields.io/badge/MySQL%20Workbench-ejecución-F29111?style=for-the-badge)
