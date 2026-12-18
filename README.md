@@ -115,4 +115,4 @@ Cada consulta va precedida de un comentario con su número, para ubicarla fácil
 ## Autor
 
 **Oliver Estivemsom Moreno Patiño**
-Campuslands · Software · Grupo A4
+Campuslands · Grupo A4
